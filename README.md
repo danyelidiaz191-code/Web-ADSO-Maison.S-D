@@ -19,3 +19,8 @@ Página web de Cejas y Pestañas
 
 ## Pendientes
 Subir img ✅
+
+Cambios por la revisión del cliente 
+Citas en agendar.html solo a partir del 01 de noviembre de 2026
+Bloqueo de domingos en agendar cita
+Botón enviar en agendar cita
