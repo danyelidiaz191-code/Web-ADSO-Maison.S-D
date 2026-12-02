@@ -23,5 +23,5 @@ Página web de Cejas, Pestañas y Uñas
 - [x] Subir img
 - Cambios por la revisión del cliente:
   - [x] Citas en agendar.html solo a partir del 01 de noviembre de 2026
-  - [x] Bloqueo de domingos en agendar cita
+  - [] Bloqueo de domingos en agendar cita
   - [x] Botón enviar en agendar cita
